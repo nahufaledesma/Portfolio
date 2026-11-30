@@ -111,3 +111,38 @@ li {
   font-size: 1.1rem;
   cursor: pointer;
 }
+.proyectos-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.proyecto {
+  background: var(--fondo);
+  border: 1px solid var(--acento);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+}
+
+.proyecto h3 {
+  margin-bottom: 0.4rem;
+}
+
+.tecnologias {
+  font-size: 0.85rem;
+  margin: 0.5rem 0 0.8rem;
+}
+
+.enlaces {
+  display: flex;
+  gap: 1rem;
+}
+
+.enlaces a {
+  color: var(--acento);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.enlaces a:hover {
+  text-decoration: underline;
+}
