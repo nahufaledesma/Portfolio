@@ -3,7 +3,7 @@
   --tarjeta: #1e293b;
   --texto: #e2e8f0;
   --texto-suave: #94a3b8;
-  --acento: #38bdf8;
+  --acento: #a78bfa;
 }
 
 * {
@@ -90,4 +90,24 @@ ul {
 li {
   background: var(--fondo);
   border: 1px solid var(--acento);
-  border-radius:
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.95rem;
+}
+[data-tema="claro"] {
+  --fondo: #f1f5f9;
+  --tarjeta: #ffffff;
+  --texto: #0f172a;
+  --texto-suave: #475569;
+  --acento: #7c3aed;
+}
+
+#btn-tema {
+  margin-top: 1.5rem;
+  background: var(--tarjeta);
+  border: 1px solid var(--acento);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
